@@ -1,0 +1,116 @@
+{
+  "skill": "ultrapdfgen",
+  "version": "10.0.0",
+  "description": "100x Premium PDF Generation with 50-round deep critique",
+  
+  "quality_bar": {
+    "min_score": 99.0,
+    "critique_rounds": 50,
+    "confidence_threshold": 0.99
+  },
+  
+  "agent_multipliers": {
+    "capacity_multiplier": 100,
+    "edge_cases_per_agent": 50,
+    "adversarial_rounds": 7,
+    "cross_validation_paths": 3,
+    "semantic_passes": 7,
+    "depth_levels": 5
+  },
+  
+  "input": {
+    "repo": "itsaslamopenclawdata/PaperclipTasksLearningtoHermes",
+    "branch": "main",
+    "folder": "/",
+    "file_pattern": "*.md"
+  },
+  
+  "output": {
+    "repo": "itsaslamopenclawdata/PaperclipTasksLearningtoHermes",
+    "branch": "main",
+    "folder": "UltraPDFOutput",
+    "filename_format": "{date}-{name}-ultra-v{version}",
+    "quality_seal": true
+  },
+  
+  "critique_phases": {
+    "surface_validation": {
+      "rounds": "1-10",
+      "focus": ["formatting", "structure", "completeness", "metadata", "accessibility"],
+      "min_score": 95
+    },
+    "deep_content": {
+      "rounds": "11-20",
+      "focus": ["accuracy", "depth", "coherence", "relevance", "actionability"],
+      "min_score": 98
+    },
+    "technical": {
+      "rounds": "21-30",
+      "focus": ["code_correctness", "security", "performance", "best_practices", "testing"],
+      "min_score": 98
+    },
+    "adversarial": {
+      "rounds": "31-40",
+      "focus": ["edge_cases", "failure_modes", "stress_tests", "compatibility", "resilience"],
+      "min_score": 95
+    },
+    "meta": {
+      "rounds": "41-50",
+      "focus": ["cross_validation", "calibration", "improvement", "final_quality", "production_ready"],
+      "min_score": 99
+    }
+  },
+  
+  "agents": {
+    "count": 28,
+    "phases": 7,
+    "capabilities": {
+      "AGT-001": "MetaOrchestrator",
+      "AGT-002": "UltraGitReader",
+      "AGT-003": "ContentTopographer",
+      "AGT-004": "UltraPainPointAnalyst",
+      "AGT-005": "PrerequisiteCartographer",
+      "AGT-006": "ConceptualTopologist",
+      "AGT-007": "UserPersonaEngine",
+      "AGT-008": "ContextualAnchorEngine",
+      "AGT-009": "SolutionArchitectSupreme",
+      "AGT-010": "StepMasterEngine",
+      "AGT-011": "CodeExampleForge",
+      "AGT-012": "PitfallOracle",
+      "AGT-013": "EdgeCaseLaboratory",
+      "AGT-014": "VisualStoryteller",
+      "AGT-015": "MindMapGenesis",
+      "AGT-016": "DiagramEngine",
+      "AGT-017": "DataVizComposer",
+      "AGT-018": "IconicVocabulary",
+      "AGT-019": "LayoutArchitect",
+      "AGT-020": "LearningPathEngine",
+      "AGT-021": "MnemonicFactory",
+      "AGT-022": "SpacedRepetitionScheduler",
+      "AGT-023": "CognitiveLoadManager",
+      "AGT-024": "DualLayerComposer",
+      "AGT-025": "GlossaryEngine",
+      "AGT-026": "CrossReferenceWeaver",
+      "AGT-027": "UltraCritiqueAgent",
+      "AGT-028": "MetaQualitySealer",
+      "AGT-029": "PDFComposerSupreme",
+      "AGT-030": "VisualPolishEngine"
+    }
+  },
+  
+  "github": {
+    "token_env": "GITHUB_TOKEN",
+    "api_base": "https://api.github.com"
+  },
+  
+  "gdrive": {
+    "enabled": false
+  },
+  
+  "advanced": {
+    "parallel_execution": true,
+    "adaptive_timeout": true,
+    "quality_spiral": true,
+    "confidence_boosting": true
+  }
+}
