@@ -1,14 +1,12 @@
 {
   "skill": "ultrapdfgen",
-  "version": "10.0.0",
-  "description": "100x Premium PDF Generation with 50-round deep critique",
-  
+  "version": "10.1.0",
+  "description": "Premium PDF generation with deep critique and canonical QuantumAgentic Works publication theme",
   "quality_bar": {
-    "min_score": 99.0,
+    "min_score": 99,
     "critique_rounds": 50,
     "confidence_threshold": 0.99
   },
-  
   "agent_multipliers": {
     "capacity_multiplier": 100,
     "edge_cases_per_agent": 50,
@@ -17,14 +15,12 @@
     "semantic_passes": 7,
     "depth_levels": 5
   },
-  
   "input": {
     "repo": "itsaslamopenclawdata/PaperclipTasksLearningtoHermes",
     "branch": "main",
     "folder": "/",
     "file_pattern": "*.md"
   },
-  
   "output": {
     "repo": "itsaslamopenclawdata/PaperclipTasksLearningtoHermes",
     "branch": "main",
@@ -32,38 +28,66 @@
     "filename_format": "{date}-{name}-ultra-v{version}",
     "quality_seal": true
   },
-  
   "critique_phases": {
     "surface_validation": {
       "rounds": "1-10",
-      "focus": ["formatting", "structure", "completeness", "metadata", "accessibility"],
+      "focus": [
+        "formatting",
+        "structure",
+        "completeness",
+        "metadata",
+        "accessibility"
+      ],
       "min_score": 95
     },
     "deep_content": {
       "rounds": "11-20",
-      "focus": ["accuracy", "depth", "coherence", "relevance", "actionability"],
+      "focus": [
+        "accuracy",
+        "depth",
+        "coherence",
+        "relevance",
+        "actionability"
+      ],
       "min_score": 98
     },
     "technical": {
       "rounds": "21-30",
-      "focus": ["code_correctness", "security", "performance", "best_practices", "testing"],
+      "focus": [
+        "code_correctness",
+        "security",
+        "performance",
+        "best_practices",
+        "testing"
+      ],
       "min_score": 98
     },
     "adversarial": {
       "rounds": "31-40",
-      "focus": ["edge_cases", "failure_modes", "stress_tests", "compatibility", "resilience"],
+      "focus": [
+        "edge_cases",
+        "failure_modes",
+        "stress_tests",
+        "compatibility",
+        "resilience"
+      ],
       "min_score": 95
     },
     "meta": {
       "rounds": "41-50",
-      "focus": ["cross_validation", "calibration", "improvement", "final_quality", "production_ready"],
+      "focus": [
+        "cross_validation",
+        "calibration",
+        "improvement",
+        "final_quality",
+        "production_ready"
+      ],
       "min_score": 99
     }
   },
-  
   "agents": {
-    "count": 28,
-    "phases": 7,
+    "count": 30,
+    "phases": 8,
     "capabilities": {
       "AGT-001": "MetaOrchestrator",
       "AGT-002": "UltraGitReader",
@@ -97,20 +121,25 @@
       "AGT-030": "VisualPolishEngine"
     }
   },
-  
   "github": {
     "token_env": "GITHUB_TOKEN",
     "api_base": "https://api.github.com"
   },
-  
   "gdrive": {
     "enabled": false
   },
-  
   "advanced": {
     "parallel_execution": true,
     "adaptive_timeout": true,
     "quality_spiral": true,
     "confidence_boosting": true
+  },
+  "publication_theme": {
+    "default": "quantumagenticworks_field_manual",
+    "config_file": "config/quantumagenticworks-theme.json",
+    "sample_baseline": "approved 44-page QuantumAgentic Works field-manual PDF",
+    "copy_topic_content": false,
+    "rendered_visual_qa": true,
+    "arbitrary_visual_count_requirements": false
   }
 }
