@@ -1,6 +1,6 @@
-# UltraPDFGen v10.0 — 100x Premium PDF Generation System
+# UltraPDFGen v10.1 — Premium PDF Generation + QuantumAgentic Works Publication System
 
-[![Version](https://img.shields.io/badge/Version-10.0.0-blue.svg)]()
+[![Version](https://img.shields.io/badge/Version-10.1.0-blue.svg)]()
 [![Quality](https://img.shields.io/badge/Quality-99.2%2F100-green.svg)]()
 [![Critique Rounds](https://img.shields.io/badge/Critique%20Rounds-50-orange.svg)]()
 
@@ -298,3 +298,33 @@ For internal use. Generated content is owned by the user.
 ---
 
 *UltraPDFGen: When only the absolute best will do.*
+
+
+---
+
+## QuantumAgentic Works canonical publication theme (v10.1)
+
+UltraPDFGen now includes a reusable visual-format baseline learned from the approved 44-page QuantumAgentic Works field-manual sample.
+
+It standardizes:
+- QuantumAgentic Works logo placement and website treatment
+- clean editorial front cover and back cover
+- title/edition/copyright/disclaimer page
+- contents-page grammar
+- running headers and footers
+- orange chapter numbers + navy heading hierarchy
+- navy-header tables with restrained alternating rows
+- semantic TIP, WARNING, RECAP and TRY IT callouts
+- monospaced code/prompt/schema blocks
+- clean workflow/architecture diagrams
+- checklists
+- primary-source bibliography pages
+- About the author and edition notes
+- page-number / total-page treatment
+- whitespace, pagination and rendered-PDF QA rules
+
+The theme is stored at `config/quantumagenticworks-theme.json` and documented in `STYLE_GUIDE.md`.
+
+**Important:** the system learns the sample's design and publication conventions only; it does not copy the sample book's topic content.
+
+The sample also changes an older UltraPDF assumption: premium quality does **not** require arbitrary quantities of visuals, icons or pages. v10.1 prioritizes relevance, evidence, readability and visual consistency over decorative volume.
