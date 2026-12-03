@@ -1,0 +1,143 @@
+{
+  "theme_id": "quantumagenticworks_field_manual",
+  "version": "1.0.0",
+  "source": "Approved 44-page QuantumAgentic Works sample PDF; format/branding conventions only",
+  "brand": {
+    "name": "QuantumAgentic Works",
+    "website": "https://quantumagenticworks.com",
+    "logo_policy": "Use approved logo asset only; preserve aspect ratio; never redraw or approximate",
+    "interior_logo_position": "footer-left",
+    "back_cover_logo_position": "lower-right"
+  },
+  "palette": {
+    "navy": "#173B63",
+    "burnt_orange": "#B85F2B",
+    "text": "#20262D",
+    "paper": "#FFFFFF",
+    "warm_gray": "#F4F3EF",
+    "tip_bg": "#EAF6EF",
+    "warning_bg": "#FCEDE5",
+    "recap_bg": "#F1EFF8",
+    "try_it_bg": "#EAF2FA"
+  },
+  "cover": {
+    "editorial_label": "upper-left",
+    "website": "upper-right",
+    "title": "large left-aligned deep navy",
+    "subtitle": "directly below title",
+    "audience_descriptor": "tracked uppercase when appropriate",
+    "author_brand": "lower-left",
+    "edition_date": "lower-right",
+    "style": "clean editorial whitespace"
+  },
+  "interior": {
+    "running_header": {
+      "left": "publication title uppercase",
+      "right": "current section",
+      "rule": true
+    },
+    "footer": {
+      "separator_rule": true,
+      "logo": "left",
+      "website": true,
+      "edition_date": true,
+      "page_total": "right"
+    },
+    "chapter_opener": {
+      "number": "oversized zero-padded burnt orange",
+      "title": "large deep navy",
+      "deck": true
+    },
+    "tables": {
+      "header_fill": "navy",
+      "header_text": "white",
+      "body": "white/warm-gray alternating",
+      "heavy_grid": false
+    },
+    "code_blocks": {
+      "monospace": true,
+      "background": "warm-gray",
+      "accent_rule": "navy"
+    },
+    "checklists": {
+      "square_boxes": true
+    }
+  },
+  "callouts": {
+    "TIP": {
+      "background": "tip_bg",
+      "accent": "green"
+    },
+    "WARNING": {
+      "background": "warning_bg",
+      "accent": "burnt_orange"
+    },
+    "RECAP": {
+      "background": "recap_bg",
+      "accent": "purple/navy"
+    },
+    "TRY_IT": {
+      "background": "try_it_bg",
+      "accent": "navy/blue"
+    }
+  },
+  "diagrams": {
+    "node_style": "rounded rectangles",
+    "outline": "navy",
+    "primary_node_fill": "navy",
+    "secondary_accent": "burnt_orange",
+    "background": "white",
+    "caption": "restrained",
+    "priority": "legibility over decoration"
+  },
+  "sources": {
+    "dedicated_section": true,
+    "group_labels": "tracked uppercase burnt orange",
+    "prefer_primary_sources": true,
+    "include_access_date_when_relevant": true,
+    "time_sensitive_disclaimer": true
+  },
+  "back_cover": {
+    "background": "very pale geometric/network lines",
+    "editorial_label": "burnt orange uppercase",
+    "title": "deep navy",
+    "positioning_rule": "slim burnt orange vertical",
+    "section_labels": [
+      "WHAT YOU'LL LEARN",
+      "WHO IT'S FOR"
+    ],
+    "learning_bullets": "small burnt-orange diamonds",
+    "author_edition": "lower-left",
+    "logo_website": "lower-right",
+    "disclaimer": "bottom"
+  },
+  "qa_required": [
+    "approved logo and aspect ratio",
+    "correct website",
+    "palette consistency",
+    "running header/footer consistency",
+    "edition/date consistency",
+    "page current/total correctness",
+    "chapter hierarchy",
+    "table treatment",
+    "code overflow",
+    "semantic callout styling",
+    "diagram legibility",
+    "TOC page references",
+    "source/access-date completeness where applicable",
+    "about-author and edition notes where applicable",
+    "no overlap clipping truncation or margin violations",
+    "no placeholders",
+    "no decorative asset-count padding",
+    "back-cover branding",
+    "accessibility",
+    "rendered representative-page inspection"
+  ],
+  "content_policy": {
+    "copy_sample_topic_content": false,
+    "force_visual_counts": false,
+    "force_page_count": false,
+    "force_cover_abstract": false,
+    "principle": "clarity, evidence, whitespace and consistency over ornamental volume"
+  }
+}
